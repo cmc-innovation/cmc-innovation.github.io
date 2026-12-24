@@ -38,6 +38,26 @@ function boton(texto, accion) {
   return b;
 }
 
+// Ventana de confirmación con el estilo del panel
+function confirmar(texto) {
+  const d = crear('dialog', 'confirmar');
+  const form = crear('form');
+  form.method = 'dialog';
+  const no = crear('button', 'filtro', 'Cancelar');
+  const si = crear('button', 'filtro activo', 'Sí, borrar');
+  si.value = 'si';
+  const acciones = crear('div', 'confirmar-acciones');
+  acciones.append(no, si);
+  form.append(crear('h3', '', 'Confirmar'), crear('p', '', texto), acciones);
+  d.append(form);
+  document.body.append(d);
+  d.showModal();
+  return new Promise(listo => d.addEventListener('close', () => {
+    d.remove();
+    listo(d.returnValue === 'si');
+  }));
+}
+
 /* ---------- Sesión ---------- */
 async function revisarSesion() {
   const { data: { session } } = await db.auth.getSession();
@@ -381,7 +401,7 @@ function editar(p) {
 }
 
 async function borrar(p) {
-  if (!confirm(`¿Borrar "${p.titulo}"? No se puede deshacer.`)) return;
+  if (!await confirmar(`¿Borrar "${p.titulo}"? No se puede deshacer.`)) return;
   const { error } = await db.from('proyectos').delete().eq('id', p.id).select().single();
   if (error) return avisar('No se pudo borrar: ' + error.message);
   const rutas = [...p.imagenes, ...(p.imagenes_movil || [])];
@@ -425,7 +445,7 @@ function pintarCategorias() {
     li.append(crear('span', '', c.nombre), boton('Borrar', async () => {
       if (proyectos.some(p => categoriasDe(p).includes(c.slug)))
         return avisar('Primero cambia de categoría los trabajos que la usan.');
-      if (!confirm(`¿Borrar la categoría "${c.nombre}"?`)) return;
+      if (!await confirmar(`¿Borrar la categoría "${c.nombre}"?`)) return;
       const { error } = await db.from('categorias').delete().eq('slug', c.slug);
       if (error) return avisar('No se pudo borrar: ' + error.message);
       avisar('');
@@ -480,7 +500,7 @@ async function cargarMensajes() {
       acciones.append(b);
     });
     acciones.append(boton('Borrar', async () => {
-      if (!confirm('¿Borrar este mensaje? No se puede deshacer.')) return;
+      if (!await confirmar('¿Borrar este mensaje? No se puede deshacer.')) return;
       const r = await db.from('mensajes').delete().eq('id', m.id);
       if (r.error) return avisar('No se pudo borrar.');
       cargarMensajes();
