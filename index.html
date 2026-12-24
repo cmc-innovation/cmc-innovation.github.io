@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CMC Innovation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="img/favicon-32x32.png" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <a href="#inicio" class="logo-link">
+        <img src="img/logo3.png" alt="CMC Innovation Logo" class="logo-img" />
+      </a>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+        <!-- Nuevo enlace a Equipo -->
+        <li><a href="#equipo" class="nav-link">Equipo</a></li>
+        <li><a href="#contacto" class="btn-nav">Contacto</a></li>
+      </ul>
+
+      <button id="menu-btn" class="menu-btn" aria-label="Abrir menú">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <div class="bloque-video bloque-hero">
+    <video class="fondo-video" data-src="video/hero.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+    <section id="inicio" class="section hero reveal">
+      <div class="hero-content">
+        <span class="badge">Desarrollamos ideas, creamos posibilidades</span>
+        <h1>Soluciones digitales de <span class="text-gradient">alto impacto</span></h1>
+        <p class="subtitle">Especialistas en Desarrollo Web, Modelado 3D, Apps Móviles y PWA para empresas que quieren destacar.</p>
+        <div class="hero-buttons">
+          <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+          <a href="#contacto" class="btn-secondary">Hablemos de tu idea</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+    <!-- NUEVO: TECNOLOGÍAS (Marquee) -->
+<section class="section tech-marquee border-top reveal" style="padding: 3rem 0; overflow: hidden;">
+  <p style="text-align: center; color: var(--gris); font-size: 0.9rem; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 0.1em;">Tecnologías que dominamos</p>
+  <div class="marquee">
+    <div class="marquee-content">
+      <!-- Desarrollo -->
+      <span>React</span> <span>•</span>
+      <span>Node.js</span> <span>•</span>
+      <span>Three.js</span> <span>•</span>
+      <span>React Native</span> <span>•</span>
+      <span>Flutter</span> <span>•</span>
+      <span>Astro</span> <span>•</span>
+      <span>WordPress</span> <span>•</span>
+      <span>Tailwind CSS</span> <span>•</span>
+      <span>PostgreSQL</span> <span>•</span>
+      <span>Firebase</span> <span>•</span>
+      <span>SQLite</span> <span>•</span>
+      <span>Supabase</span> <span>•</span>
+      <span>JavaScript</span> <span>•</span>
+      <span>TypeScript</span> <span>•</span>
+      <span>HTML5</span> <span>•</span>
+      <span>CSS3</span> <span>•</span>
+      <span>Git</span> <span>•</span>
+      <span>GitHub</span> <span>•</span>
+      <span>REST API</span> <span>•</span>
+      <span>PWA</span> <span>•</span>
+      <span>Vite</span> <span>•</span>
+
+      <!-- Programas / Software -->
+      <span>Figma</span> <span>•</span>
+      <span>Adobe Photoshop</span> <span>•</span>
+      <span>Adobe Illustrator</span> <span>•</span>
+      <span>After Effects</span> <span>•</span>
+      <span>Premiere Pro</span> <span>•</span>
+      <span>Blender</span> <span>•</span>
+      <span>Canva</span> <span>•</span>
+      <span>Autodesk Maya</span> <span>•</span>
+      <span>Adobe Audition</span> <span>•</span>
+    </div>
+  </div>
+</section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section border-top reveal">
+      <h2>Nuestros <span class="text-gradient">Servicios</span></h2>
+      <p class="section-desc">Tecnología y diseño de vanguardia para tu negocio.</p>
+      
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon">🌐</div>
+          <h3>Desarrollo Web</h3>
+          <p>Sitios corporativos, landing pages y portales a medida.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🧊</div>
+          <h3>Modelado 3D</h3>
+          <p>Modelos, recorridos y visualizaciones 3D interactivas.</p>
+        </div>
+        <div class="card">
+          <div class="icon">📱</div>
+          <h3>Apps Móviles</h3>
+          <p>Aplicaciones iOS y Android con React Native o Flutter.</p>
+        </div>
+        <div class="card">
+          <div class="icon">⚡</div>
+          <h3>PWA</h3>
+          <p>Progressive Web Apps rápidas, instalables y offline.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🛒</div>
+          <h3>E-commerce</h3>
+          <p>Tiendas online con pasarelas de pago y gestión de inventario.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🔧</div>
+          <h3>Mantenimiento</h3>
+          <p>Soporte, actualizaciones, seguridad y optimización.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section border-top reveal">
+      <h2>Nuestro <span class="text-gradient">Portafolio</span></h2>
+      <p class="section-desc">Una selección de los trabajos que hemos realizado.</p>
+
+      <div class="filtros" id="filtros">
+        <button data-filtro="todos" class="filtro activo">Todos</button>
+        <button data-filtro="web" class="filtro">Web</button>
+        <button data-filtro="3d" class="filtro">3D</button>
+        <button data-filtro="movil" class="filtro">Móvil</button>
+        <button data-filtro="pwa" class="filtro">PWA</button>
+      </div>
+
+      <div class="grid-2" id="grid-proyectos"></div>
+    </section>
+
+    <!-- SOBRE NOSOTROS -->
+    <div class="bloque-video bloque-sobre">
+    <video class="fondo-video" data-src="video/sobre.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+    <section id="sobre" class="section reveal">
+      <h2>Sobre <span class="text-gradient">CMC Innovation</span></h2>
+      <p>Somos un equipo apasionado por la tecnología, con experiencia en desarrollo web, modelado 3D y aplicaciones móviles. Trabajamos con empresas que necesitan soluciones digitales a medida y de alto rendimiento.</p>
+      <p>Nos diferencia nuestra rapidez de entrega, comunicación clara y soporte continuo después del lanzamiento. No solo creamos software, creamos experiencias.</p>
+    </section>
+  </div>
+
+  <!-- NUEVO: EQUIPO -->
+<section id="equipo" class="section border-top reveal">
+  <h2>Conoce al <span class="text-gradient">Equipo</span></h2>
+  <p class="section-desc">Tres mentes creativas detrás de cada proyecto.</p>
+  
+  <div class="grid-3 team-grid">
+    <!-- Miembro 1: Diseñador -->
+    <div class="team-card">
+      <div class="team-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 2a10 10 0 0 0-10 10c0 5.5 4.5 10 10 10 1.7 0 3-1.3 3-3 0-.8-.3-1.5-.8-2-.4-.4-.7-1-.7-1.7 0-1.1.9-2 2-2h2.5A4 4 0 0 0 22 9.5C22 5.4 17.5 2 12 2z"></path>
+          <circle cx="7.5" cy="10.5" r="1.2" fill="currentColor"></circle>
+          <circle cx="10.5" cy="6.8" r="1.2" fill="currentColor"></circle>
+          <circle cx="15" cy="7.5" r="1.2" fill="currentColor"></circle>
+          <circle cx="17.5" cy="11" r="1.2" fill="currentColor"></circle>
+        </svg>
+      </div>
+      <p class="role">Diseñador</p>
+      <p class="bio">Crea interfaces intuitivas y experiencias de usuario memorables. Traduce ideas en diseños funcionales y visualmente atractivos, cuidando cada detalle de la identidad y la usabilidad.</p>
+    </div>
+    
+    <!-- Miembro 2: Programador -->
+    <div class="team-card">
+      <div class="team-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="16 18 22 12 16 6"></polyline>
+          <polyline points="8 6 2 12 8 18"></polyline>
+          <line x1="14" y1="4" x2="10" y2="20"></line>
+        </svg>
+      </div>
+      <p class="role">Programador</p>
+      <p class="bio">Especialista en arquitectura de software y soluciones backend. Lidera el desarrollo técnico de cada proyecto, asegurando escalabilidad, rendimiento y buenas prácticas.</p>
+    </div>
+
+    <!-- Miembro 3: Atención al Cliente & Soporte -->
+    <div class="team-card">
+      <div class="team-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 14v-2a9 9 0 0 1 18 0v2"></path>
+          <rect x="2" y="14" width="4" height="6" rx="2"></rect>
+          <rect x="18" y="14" width="4" height="6" rx="2"></rect>
+          <path d="M20 20a3 3 0 0 1-3 3h-3"></path>
+        </svg>
+      </div>
+      <p class="role">Atención al Cliente & Soporte</p>
+      <p class="bio">Acompaña al cliente en todo el proceso, desde la primera consulta hasta la entrega y el soporte post-lanzamiento. Resuelve dudas, gestiona incidencias y mantiene una comunicación clara y cercana.</p>
+    </div>
+  </div>
+</section>
+
+    <!-- PROCESO -->
+    <section id="proceso" class="section border-top reveal">
+      <h2>Nuestro <span class="text-gradient">Proceso</span></h2>
+      <p class="section-desc">Cómo trabajamos para llevar tu idea al siguiente nivel.</p>
+      <div class="grid-4">
+        <div class="step-card">
+          <span class="step-num">01</span>
+          <h3>Descubrimiento</h3>
+          <p>Entendemos tu negocio y objetivos.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02</span>
+          <h3>Diseño</h3>
+          <p>Propuesta visual y de experiencia.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03</span>
+          <h3>Desarrollo</h3>
+          <p>Construimos y probamos el producto.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">04</span>
+          <h3>Entrega</h3>
+          <p>Desplegamos y te acompañamos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO ACTUALIZADO -->
+    <div class="bloque-video">
+    <video class="fondo-video" data-src="video/contacto.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+    <section id="contacto" class="section reveal">
+      <h2>Hablemos de tu <span class="text-gradient">proyecto</span></h2>
+      <p class="section-desc">Cuéntanos tu idea y te respondemos lo antes posible.</p>
+      
+      <div class="contacto-grid">
+        <!-- Redes y correo -->
+        <div class="contacto-redes">
+          <a href="https://www.facebook.com/profile.php?id=61597134164138" target="_blank" rel="noopener" class="red-social">
+            <div class="icon-circle">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </div>
+            <span>Cmc Innovation</span>
+          </a>
+
+          <a href="mailto:cmcinnovation.contacto@gmail.com" class="red-social">
+            <div class="icon-circle">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <span>cmcinnovation.contacto@gmail.com</span>
+          </a>
+        </div>
+
+        <!-- NUEVO: Formulario de Contacto -->
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu proyecto..." required></textarea>
+          </div>
+          <input type="text" name="sitio" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+          <div class="cf-turnstile" data-theme="dark" data-size="flexible" data-sitekey="0x4AAAAAAG_dXNjhDkKqc9-a"></div>
+          <p id="contacto-aviso" role="status"></p>
+          <button type="submit" class="btn-primary" style="width: 100%;">Enviar Mensaje</button>
+        </form>
+      </div>
+    </section>
+  </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <p>© 2026 CMC Innovation. Todos los derechos reservados.</p>
+      <p>Desarrollamos ideas, creamos posibilidades.</p>
+    </div>
+  </footer>
+
+  <!-- Galería de imágenes -->
+  <dialog id="visor" class="visor">
+    <button id="visor-cerrar" class="filtro visor-cerrar" aria-label="Cerrar">✕</button>
+    <div class="visor-cuerpo">
+      <div class="visor-escena">
+        <div class="visor-vistas" id="visor-vistas" hidden>
+          <button type="button" class="filtro activo" data-vista="compu"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg><span>Computadora</span></button>
+          <button type="button" class="filtro" data-vista="movil"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg><span>Teléfono</span></button>
+        </div>
+        <div class="visor-medio" id="visor-medio">
+          <div class="ventana-barra"></div>
+          <img id="visor-img" alt="Imagen del proyecto">
+        </div>
+        <div class="visor-nav">
+          <button id="visor-ant" class="filtro" aria-label="Anterior">←</button>
+          <span id="visor-contador"></span>
+          <button id="visor-sig" class="filtro" aria-label="Siguiente">→</button>
+        </div>
+      </div>
+      <div class="visor-info">
+        <p class="cliente" id="visor-cliente"></p>
+        <h3 id="visor-titulo"></h3>
+        <p class="desc" id="visor-desc"></p>
+        <div class="tags" id="visor-tags"></div>
+        <div class="visor-tira" id="visor-tira"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="proyectos.js"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</body>
+</html>

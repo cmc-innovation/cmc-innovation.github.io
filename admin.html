@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Panel Admin CMC</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="img/favicon-32x32.png" />
+</head>
+<body>
+  <main class="admin">
+    <header class="admin-top">
+      <img src="img/logo3.png" alt="CMC Innovation" class="logo-img">
+      <div id="acciones" hidden>
+        <a href="index.html" target="_blank" class="filtro">Ver sitio</a>
+        <button id="salir" class="filtro">Cerrar sesión</button>
+      </div>
+    </header>
+
+    <form id="login" class="contact-form">
+      <h2>Acceso</h2>
+      <div class="form-group"><label for="correo">Correo</label><input type="email" id="correo" required autocomplete="username"></div>
+      <div class="form-group"><label for="clave">Contraseña</label><input type="password" id="clave" required autocomplete="current-password"></div>
+      <button class="btn-primary">Entrar</button>
+    </form>
+
+    <p id="aviso" role="status"></p>
+
+    <div id="panel" hidden>
+      <div class="espacio">
+        <span id="espacio-texto">Calculando espacio...</span>
+        <progress id="espacio-barra" max="1073741824" value="0"></progress>
+      </div>
+
+      <nav class="filtros" id="pestanas">
+        <button class="filtro activo" data-vista="vista-form" id="tab-form">Nuevo trabajo</button>
+        <button class="filtro" data-vista="vista-lista">Editar trabajos</button>
+        <button class="filtro" data-vista="vista-categorias">Categorías</button>
+        <button class="filtro" data-vista="vista-mensajes">Mensajes</button>
+      </nav>
+
+      <section id="vista-form" class="vista editor">
+        <form id="form-proyecto" class="contact-form">
+          <h3 id="form-titulo">Nuevo trabajo</h3>
+          <div class="form-group"><label for="cliente">Cliente</label><input id="cliente" required></div>
+          <div class="form-group"><label for="titulo">Título</label><input id="titulo" required></div>
+          <div class="form-group"><label for="descripcion">Descripción</label><textarea id="descripcion" rows="3" required></textarea></div>
+          <div class="form-group">
+            <span class="etiqueta">Categorías (marca todas las que apliquen)</span>
+            <div id="categorias-check" class="opciones"></div>
+          </div>
+          <div class="form-group"><label for="etiquetas">Etiquetas (separadas por coma)</label><input id="etiquetas" placeholder="React, Node.js"></div>
+          <div class="form-group">
+            <span class="etiqueta" id="rotulo-compu">Imágenes (máx. 10 MB cada una)</span>
+            <label class="zona-archivos" id="zona">
+              <strong>＋ Agregar imágenes</strong>
+              <small>Haz clic o arrástralas aquí</small>
+              <input type="file" id="imagenes" accept="image/webp,image/jpeg,image/png" multiple>
+            </label>
+            <div id="miniaturas" class="miniaturas"></div>
+          </div>
+          <label class="check"><input type="checkbox" id="tiene-movil"> Tiene versión para teléfono (sitio responsivo)</label>
+          <div class="form-group" id="grupo-movil" hidden>
+            <span class="etiqueta">Imágenes — versión teléfono (máx. 10 MB cada una)</span>
+            <label class="zona-archivos" id="zona-movil">
+              <strong>＋ Agregar imágenes de teléfono</strong>
+              <small>Haz clic o arrástralas aquí</small>
+              <input type="file" id="imagenes-movil" accept="image/webp,image/jpeg,image/png" multiple>
+            </label>
+            <div id="miniaturas-movil" class="miniaturas"></div>
+            <label class="check"><input type="checkbox" id="portada-movil"> Mostrar la vista de teléfono en la tarjeta del portafolio</label>
+          </div>
+          <small id="peso" class="etiqueta"></small>
+          <label class="check"><input type="checkbox" id="visible" checked> Publicado (visible en el sitio)</label>
+          <button class="btn-primary" id="guardar">Guardar</button>
+          <button type="button" class="filtro" id="cancelar">Limpiar</button>
+        </form>
+        <aside>
+          <p class="etiqueta">Vista previa</p>
+          <div id="previa"></div>
+        </aside>
+      </section>
+
+      <section id="vista-lista" class="vista" hidden>
+        <input type="search" id="buscar" class="campo" placeholder="Buscar por título o cliente">
+        <ul id="lista"></ul>
+      </section>
+
+      <section id="vista-mensajes" class="vista" hidden>
+        <ul id="lista-mensajes"></ul>
+      </section>
+
+      <section id="vista-categorias" class="vista" hidden>
+        <form id="form-categoria" class="fila">
+          <input id="nueva-categoria" class="campo" placeholder="Nombre de la categoría" required maxlength="30">
+          <button class="btn-primary">Agregar</button>
+        </form>
+        <ul id="lista-categorias"></ul>
+      </section>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
